@@ -1,35 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mishra Family - Wikipedia Style Page</title>
-  <style>
-    body {
-      font-family: "Georgia", serif;
-      line-height: 1.6;
-      max-width: 800px;
-      margin: auto;
-      padding: 20px;
-      background-color: #f9f9f9;
-      color: #202122;
-    }
-    h1, h2 {
-      border-bottom: 1px solid #a2a9b1;
-      padding-bottom: 0.3em;
-    }
-    ul {
-      list-style: none;
-      padding: 0;
-    }
-    a {
-      color: #0645ad;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-  </style>
+  
 </head>
 <body>
   <h1>Mishra Family</h1>
